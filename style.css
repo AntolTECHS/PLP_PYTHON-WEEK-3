@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+button {
+  margin: 5px 0;
+  padding: 8px 12px;
+  cursor: pointer;
+  border: none;
+  background: #007acc;
+  color: white;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #005b99;
+}
+
+#output {
+  font-weight: bold;
+  color: darkgreen;
+}
